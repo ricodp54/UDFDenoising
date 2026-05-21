@@ -1,4 +1,4 @@
-# LaPDA: Latent-space Point Cloud Denoising with Adaptivity (TGRS).
+# Progressive Point Cloud Denoising Guided by Unsigned Distance Function (TGRS).
 
-> PyTorch implementation of the paper "LaPDA: Latent-space Point Cloud Denoising with Adaptivity".
+> PyTorch implementation of the paper "Progressive Point Cloud Denoising Guided by Unsigned Distance Function".
 
